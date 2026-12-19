@@ -39,6 +39,9 @@ status-website:
   favicon: https://qwedai.tech/apple-touch-icon.png
   faviconSvg: https://qwedai.tech/favicon.svg
   name: QWED status
+  metaTags:
+    - name: description
+      content: "Live status of QWED Security, qwedai.tech, its documentation and the dashboard preview, checked every 5 minutes, with incident history."
   introTitle: "Status of QWED Security and the qwedai.tech sites"
   introMessage: Each service is checked on a 5-minute schedule; GitHub often starts a check a few minutes late. When one stops answering, an incident opens here and closes when it is back. QWED Security is the GitHub App that checks pull requests; the others are this website, its documentation and the dashboard preview.
   navbar:
